@@ -1,0 +1,32 @@
+@font-face {
+    font-family: heading;
+    src: url(./Milker.otf);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+
+
+div{
+ background-color: rgb(28, 28, 51);
+ height: 200px;
+ width: 400%;
+
+}
+
+h1{
+   color: white;
+    font-family: heading;
+   text-align: center;
+}
