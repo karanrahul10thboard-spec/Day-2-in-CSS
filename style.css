@@ -1,0 +1,123 @@
+@font-face {
+    font-family: i;
+    src: url(./sf-pro-text_semibold.woff2);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#nav{
+    height: 60px;
+    width: 100%;
+    background-color: rgb(26, 26, 26);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0 20px;
+
+    
+}
+
+
+#main{
+    height: 75%;
+    width: 100%;
+background-image: url(./hero_iphone_17_pro__bknyzxfk2agi_mediumtall.jpg);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+
+}
+/* H1 header  */
+#main h1{
+    color: white;
+    text-align: center;
+    padding-top: 200px;
+    font-size: 50px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;    
+    top: 30px;
+    position: absolute;
+    top: -11%;
+    right: 40%;
+    font-family: i;
+    font-weight: 500;
+    
+    
+
+}
+/* H4  */
+
+#main h4{
+    color: white;
+    text-align: center;
+    padding-top: 260px;
+    font-size: 25px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+ 
+    position: absolute;
+    top: -10%;
+    right: 46%;
+    font-weight: 100;
+
+}
+
+/* Button 1 */
+#more {
+  background: #007bff;         
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  margin: 10px;
+  font-size: 15px;
+  border-radius: 50px;
+   position: absolute;
+    top: 30%;
+    right: 50%;
+}
+
+
+/* Button 2 */
+#buy {
+    background: #000000;        
+    color: #007bff;
+    border: 2px solid #007bff;
+    padding: 12px 28px;
+    margin: 10px;
+    font-size: 14px;
+    border-radius: 50px;
+    position: absolute;
+    top: 30%;
+    right: 43%;
+}
+
+
+/* Hover effect */
+#buy:hover {
+  transform: scale(1.05);
+  background: #0c4abd;
+  color: white;
+}
+
+
+#more:hover {
+  transform: scale(1.07);
+  background: #0c4abd;
+  color: white;
+  transition: ease-in-out;
+}
